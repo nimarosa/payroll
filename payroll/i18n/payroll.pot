@@ -53,8 +53,26 @@ msgstr ""
 
 #. module: payroll
 #. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+msgid "%(ok)s of %(total)s payslips ready. %(failed)s failed:"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
 #: code:addons/payroll/models/hr_payroll_structure.py:0
 msgid "%s (copy)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+msgid "%s payslips computed."
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+msgid "%s payslips confirmed."
 msgstr ""
 
 #. module: payroll
@@ -192,6 +210,15 @@ msgid "<strong>Register Name:</strong>"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid ""
+"<strong>This batch has no payslips yet.</strong>\n"
+"                    The first step is <strong>Generate Payslips</strong>: the wizard proposes\n"
+"                    every employee with a contract in the period, and the\n"
+"                    payslips are then computed and confirmed from here."
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 msgid "<strong>Total</strong>"
 msgstr ""
@@ -216,6 +243,13 @@ msgstr ""
 msgid ""
 "A payslip applies the salary rules of the employee's structure to\n"
 "                a period. Payslips are usually generated from a payslip batch."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
+msgid ""
+"A refund payslip is created, already confirmed, with every amount of this "
+"one reversed. Continue?"
 msgstr ""
 
 #. module: payroll
@@ -282,6 +316,11 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_type_icon
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_type_icon
 msgid "Activity Type Icon"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Add Payslips"
 msgstr ""
 
 #. module: payroll
@@ -525,6 +564,22 @@ msgid "Close"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Close the batch: its payslips can no longer be added or changed."
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_run__stage__close
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Closed"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Closed Payslip Batches"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__code
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__code
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_worked_days__code
@@ -572,6 +627,13 @@ msgid "Computation"
 msgstr ""
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Compute All"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__compute_date
 msgid "Compute Date"
 msgstr ""
@@ -580,6 +642,23 @@ msgstr ""
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_change_state__state__verify
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Compute Sheet"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Compute again the payslips that are not confirmed yet."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Compute and confirm every pending payslip in one step."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid ""
+"Compute every pending payslip. The ones that fail are listed in the "
+"notification and in the chatter; the others move on."
 msgstr ""
 
 #. module: payroll
@@ -621,13 +700,33 @@ msgid "Confirm"
 msgstr ""
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Confirm All"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid ""
+"Confirm every computed payslip. The ones that fail are listed in the "
+"notification and in the chatter."
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__prevent_compute_on_confirm
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Confirm payslips without recomputing"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_run__stage__confirmed
+msgid "Confirmed"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__contract_id
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__contract_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__contract_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__contract_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_worked_days__contract_id
@@ -705,6 +804,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__create_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__create_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__create_uid
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__create_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__create_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__create_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__create_uid
@@ -722,6 +822,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__create_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__create_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__create_date
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__create_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__create_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__create_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__create_date
@@ -740,7 +841,9 @@ msgid "Credit Note"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip__currency_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__currency_id
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__currency_id
 msgid "Currency"
 msgstr ""
 
@@ -751,6 +854,7 @@ msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__date_from
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__date_start
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__date_from
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__date_start
 #: model:ir.model.fields,field_description:payroll.field_payslip_lines_contribution_register__date_from
@@ -759,6 +863,7 @@ msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__date_to
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__date_end
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__date_end
 #: model:ir.model.fields,field_description:payroll.field_payslip_lines_contribution_register__date_to
 msgid "Date To"
@@ -830,6 +935,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__display_name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__display_name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__display_name
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__display_name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__display_name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__display_name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__display_name
@@ -860,6 +966,7 @@ msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip__state__draft
+#: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_run__stage__draft
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_run__state__draft
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
@@ -872,6 +979,14 @@ msgid "Draft Payslip Batches"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip_run__stage
+msgid ""
+"Draft: the batch has no payslips yet. In Progress: some payslips are not "
+"confirmed yet. Confirmed: every payslip is confirmed (or cancelled). Closed:"
+" the batch has been closed."
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__dynamic_filtered_payslip_lines
 msgid "Dynamic Filtered Payslip Lines"
 msgstr ""
@@ -879,6 +994,7 @@ msgstr ""
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_employee
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__employee_id
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__employee_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__employee_id
 msgid "Employee"
 msgstr ""
@@ -895,6 +1011,11 @@ msgid "Employee Payslips"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model,name:payroll.model_hr_payslip_employees_line
+msgid "Employee to pay in a payslip batch"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_contract__resource_calendar_id
 msgid "Employee's working schedule."
 msgstr ""
@@ -905,6 +1026,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
 msgid "Employees"
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__line_ids
+msgid "Employees to Pay"
 msgstr ""
 
 #. module: payroll
@@ -1000,12 +1126,18 @@ msgstr ""
 #. module: payroll
 #: model:ir.actions.act_window,name:payroll.action_hr_payslip_by_employees
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
 msgid "Generate Payslips"
 msgstr ""
 
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_payslip_employees
 msgid "Generate payslips for all selected employees"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Generate payslips for employees that are not in the batch yet."
 msgstr ""
 
 #. module: payroll
@@ -1066,6 +1198,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__id
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__id
@@ -1121,6 +1254,12 @@ msgstr ""
 msgid ""
 "If you have doubts about coding salary rules, check the \"Help\" tab in this"
 " form."
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_run__stage__progress
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "In Progress"
 msgstr ""
 
 #. module: payroll
@@ -1186,6 +1325,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__write_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__write_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__write_uid
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__write_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__write_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__write_uid
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__write_uid
@@ -1203,6 +1343,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__write_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__write_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__write_date
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__write_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__write_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__write_date
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__write_date
@@ -1321,6 +1462,18 @@ msgid "Net Salary"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__net_total
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_tree
+msgid "Net Total"
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip__net_wage
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Net Wage"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_calendar_event_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
@@ -1427,6 +1580,11 @@ msgstr ""
 msgid ""
 "Only rejected payslips can be reset to draft, the payslip %(nm)s is in "
 "%(st)s state"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Open"
 msgstr ""
 
 #. module: payroll
@@ -1543,8 +1701,15 @@ msgid "Payslip 'Date From' must be earlier than 'Date To'."
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees__payslip_run_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__payslip_run_id
 msgid "Payslip Batch"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+msgid "Payslip Batch %(period)s"
 msgstr ""
 
 #. module: payroll
@@ -1625,6 +1790,16 @@ msgid "Payslip Worked Days"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Payslip batches that are not closed yet"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Payslip batches with payslips left to confirm"
+msgstr ""
+
+#. module: payroll
 #: model:mail.template,subject:payroll.mail_template_hr_payslip
 msgid ""
 "Payslip for {{object.payslip_run_id.name}} from {{object.company_id.name}}"
@@ -1638,6 +1813,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__slip_ids
 #: model_terms:ir.ui.view,arch_db:payroll.hr_employee_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_tree
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Payslips"
 msgstr ""
@@ -1652,6 +1828,16 @@ msgstr ""
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
 msgid "Payslips by Employees"
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__draft_slip_count
+msgid "Payslips to Compute"
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__verify_slip_count
+msgid "Payslips to Confirm"
 msgstr ""
 
 #. module: payroll
@@ -1770,6 +1956,16 @@ msgid "Rate (%)"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
+msgid "Recompute"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "Recompute All"
+msgstr ""
+
+#. module: payroll
 #. odoo-python
 #: code:addons/payroll/models/hr_payslip_line.py:0
 msgid "Recursion error. Only one line should be parent of %s"
@@ -1822,6 +2018,13 @@ msgstr ""
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip__state__cancel
 msgid "Rejected"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
+msgid ""
+"Remove whoever should not be paid (or add somebody) and click\n"
+"                        <strong>Generate</strong>: one payslip per employee is created and computed."
 msgstr ""
 
 #. module: payroll
@@ -1931,6 +2134,7 @@ msgstr ""
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_payroll_structure
 #: model:ir.model.fields,field_description:payroll.field_hr_contract__struct_id
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__struct_id
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Salary Structure"
@@ -2029,6 +2233,12 @@ msgid "Show only lines that appear on payslip"
 msgstr ""
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__stage
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Stage"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Start Date"
 msgstr ""
@@ -2058,7 +2268,21 @@ msgstr ""
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__struct_id
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__struct_id
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Structure"
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip_run__net_total
+msgid ""
+"Sum of the net wages of the payslips of the batch, cancelled ones excluded. "
+"A payslip that is not computed yet adds nothing."
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_payslip_run.py:0
+msgid "The batch %s has no pending payslips."
 msgstr ""
 
 #. module: payroll
@@ -2097,6 +2321,19 @@ msgid ""
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
+msgid ""
+"The list already holds <strong>every employee with a contract</strong> in "
+"the period"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/wizard/hr_payroll_payslips_by_employees.py:0
+msgid "The list is empty: there is nobody to pay. Add at least one employee."
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__condition_range_max
 #: model:ir.model.fields,help:payroll.field_hr_salary_rule__condition_range_max
 msgid "The maximum amount, applied for this rule."
@@ -2106,6 +2343,11 @@ msgstr ""
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__condition_range_min
 #: model:ir.model.fields,help:payroll.field_hr_salary_rule__condition_range_min
 msgid "The minimum amount, applied for this rule."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
+msgid "The one of each contract"
 msgstr ""
 
 #. module: payroll
@@ -2198,6 +2440,18 @@ msgstr ""
 #: model:ir.model.fields,help:payroll.field_hr_salary_rule__formula_help
 msgid ""
 "What a salary rule formula may use, including what other modules add to it."
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip__net_wage
+msgid ""
+"What the employee is paid: the total of the payslip line with code NET. It "
+"is negative on a refund payslip."
+msgstr ""
+
+#. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_employees_line__wizard_id
+msgid "Wizard"
 msgstr ""
 
 #. module: payroll
@@ -2381,4 +2635,9 @@ msgstr ""
 #. odoo-python
 #: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "values related/calculated for the current contract"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.view_hr_payslip_by_employees
+msgid "who has no payslip in this batch yet."
 msgstr ""
